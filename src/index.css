@@ -1,0 +1,207 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* ── Deep navy canvas (light mode uses same navy palette) ── */
+  --background: #0d1b2e;
+  --foreground: #f0f4f8;
+  --card: #132035;
+  --card-foreground: #f0f4f8;
+  --popover: #132035;
+  --popover-foreground: #f0f4f8;
+  /* Primary brand: Orange */
+  --primary: #1e2f47;
+  --primary-foreground: #fc8026;
+  /* Secondary accent: Cyan/Teal */
+  --secondary: #0a2a3a;
+  --secondary-foreground: #00c8e8;
+  /* Muted: deep navy shade for subtle backgrounds */
+  --muted: #101e30;
+  --muted-foreground: #8da3b8;
+  /* Accent: cyan tint */
+  --accent: #0e2d44;
+  --accent-foreground: #00c8e8;
+  /* Destructive: red for errors */
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  /* Borders and inputs */
+  --border: #1e3550;
+  --input: #182c42;
+  --ring: #fc8026;
+  /* Charts */
+  --chart-1: #fc8026;
+  --chart-2: #00c8e8;
+  --chart-3: #a78bfa;
+  --chart-4: #f472b6;
+  --chart-5: #8da3b8;
+  /* Sidebar */
+  --sidebar: #0a1525;
+  --sidebar-foreground: #f0f4f8;
+  --sidebar-primary: #1e2f47;
+  --sidebar-primary-foreground: #fc8026;
+  --sidebar-accent: #0e2d44;
+  --sidebar-accent-foreground: #00c8e8;
+  --sidebar-border: #1e3550;
+  --sidebar-ring: #fc8026;
+  /* Typography */
+  --font-sans: Geist Variable, ui-sans-serif, system-ui, sans-serif;
+  --font-serif: Geist Variable, ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace;
+  --radius: 1rem;
+  --shadow-x: 2px;
+  --shadow-y: 4px;
+  --shadow-blur: 12px;
+  --shadow-spread: 0px;
+  --shadow-opacity: 0.7;
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  /* Card shadows: orange ambient + deep drop */
+  --shadow-2xs: 0 0 8px 0 rgba(252, 128, 38, 0.10), 2px 4px 12px 0 rgba(0, 0, 0, 0.55);
+  --shadow-xs:  0 0 8px 0 rgba(252, 128, 38, 0.10), 2px 4px 12px 0 rgba(0, 0, 0, 0.55);
+  --shadow-sm:  0 0 12px 0 rgba(252, 128, 38, 0.12), 2px 4px 16px 0 rgba(0, 0, 0, 0.60);
+  --shadow:     0 0 16px 0 rgba(252, 128, 38, 0.14), 2px 4px 20px 0 rgba(0, 0, 0, 0.65);
+  --shadow-md:  0 0 20px 0 rgba(252, 128, 38, 0.16), 2px 6px 24px 0 rgba(0, 0, 0, 0.65);
+  --shadow-lg:  0 0 28px 0 rgba(252, 128, 38, 0.18), 2px 8px 32px 0 rgba(0, 0, 0, 0.70);
+  --shadow-xl:  0 0 40px 0 rgba(252, 128, 38, 0.20), 2px 12px 40px 0 rgba(0, 0, 0, 0.75);
+  --shadow-2xl: 0 0 60px 0 rgba(252, 128, 38, 0.24), 2px 16px 56px 0 rgba(0, 0, 0, 0.80);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  /* ── Darker navy for dark mode ── */
+  --background: #060d18;
+  --foreground: #f0f4f8;
+  --card: #0c1a2e;
+  --card-foreground: #f0f4f8;
+  --popover: #0c1a2e;
+  --popover-foreground: #ffffff;
+  /* Primary brand: Orange */
+  --primary: #161f2e;
+  --primary-foreground: #fc8026;
+  /* Secondary accent: Cyan/Teal */
+  --secondary: #071e2e;
+  --secondary-foreground: #00c8e8;
+  /* Muted */
+  --muted: #0a1525;
+  --muted-foreground: #7a93aa;
+  /* Accent */
+  --accent: #0b2035;
+  --accent-foreground: #00c8e8;
+  /* Destructive: red */
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  /* Borders and inputs */
+  --border: #1a2e45;
+  --input: #111e2e;
+  --ring: #fc8026;
+  /* Charts */
+  --chart-1: #fc8026;
+  --chart-2: #00c8e8;
+  --chart-3: #a78bfa;
+  --chart-4: #f472b6;
+  --chart-5: #7a93aa;
+  /* Sidebar */
+  --sidebar: #050c17;
+  --sidebar-foreground: #f0f4f8;
+  --sidebar-primary: #161f2e;
+  --sidebar-primary-foreground: #fc8026;
+  --sidebar-accent: #0b2035;
+  --sidebar-accent-foreground: #00c8e8;
+  --sidebar-border: #1a2e45;
+  --sidebar-ring: #fc8026;
+  /* Typography */
+  --font-sans: Geist Variable, ui-sans-serif, system-ui, sans-serif;
+  --font-serif: Geist Variable, ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace;
+  --radius: 1rem;
+  --shadow-x: 2px;
+  --shadow-y: 4px;
+  --shadow-blur: 12px;
+  --shadow-spread: 0px;
+  --shadow-opacity: 0.7;
+  --shadow-color: rgba(0, 0, 0, 0.6);
+  /* Card shadows: orange ambient + deep drop */
+  --shadow-2xs: 0 0 8px 0 rgba(252, 128, 38, 0.12), 2px 4px 12px 0 rgba(0, 0, 0, 0.65);
+  --shadow-xs:  0 0 8px 0 rgba(252, 128, 38, 0.12), 2px 4px 12px 0 rgba(0, 0, 0, 0.65);
+  --shadow-sm:  0 0 12px 0 rgba(252, 128, 38, 0.14), 2px 4px 16px 0 rgba(0, 0, 0, 0.70);
+  --shadow:     0 0 16px 0 rgba(252, 128, 38, 0.16), 2px 4px 20px 0 rgba(0, 0, 0, 0.75);
+  --shadow-md:  0 0 20px 0 rgba(252, 128, 38, 0.18), 2px 6px 24px 0 rgba(0, 0, 0, 0.75);
+  --shadow-lg:  0 0 28px 0 rgba(252, 128, 38, 0.20), 2px 8px 32px 0 rgba(0, 0, 0, 0.80);
+  --shadow-xl:  0 0 40px 0 rgba(252, 128, 38, 0.22), 2px 12px 40px 0 rgba(0, 0, 0, 0.85);
+  --shadow-2xl: 0 0 60px 0 rgba(252, 128, 38, 0.26), 2px 16px 56px 0 rgba(0, 0, 0, 0.90);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --font-serif: var(--font-serif);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --shadow-2xs: var(--shadow-2xs);
+  --shadow-xs: var(--shadow-xs);
+  --shadow-sm: var(--shadow-sm);
+  --shadow: var(--shadow);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+  --shadow-xl: var(--shadow-xl);
+  --shadow-2xl: var(--shadow-2xl);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer base {
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
